@@ -24,7 +24,7 @@ print("hindi marks : ",hindimarks)
 print("\ntotal marks 500/",totalmarks)
 
 ispass = englishmarks >= 33 and gujaratimarks >= 33 and mathematicsmarks >= 33 and sciencemarks >= 33 and hindimarks >=33 
-
+    
 if(ispass):
     print("\nresult : congratulation you are pass")  
 else:
