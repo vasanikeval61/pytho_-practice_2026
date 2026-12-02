@@ -1,0 +1,15 @@
+# assignment operators ma ( = , += , -= , *= , /= , %= , **=)
+
+num = 50 
+
+Addition = num + 10
+Subtraction = num - 10
+Multiplication = num * 10
+Division = num / 10 
+Modulo = num % 10
+
+print("Addition : ", Addition)
+print("Subtraction : ", Subtraction)
+print("Multiplication", Multiplication)
+print("Division", Division)
+print("Modulo", Modulo)

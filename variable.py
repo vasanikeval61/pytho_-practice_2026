@@ -5,4 +5,8 @@
 name = "vasani keval"
 age = 18
 study = "college 2 year" 
+
+print(name)
+print(age)
+print(study)
  

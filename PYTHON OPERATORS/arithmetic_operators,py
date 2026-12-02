@@ -1,0 +1,18 @@
+# arithmetic operators ma ( + , - , * , / , % , ** )
+
+a = 25
+b = 50 
+
+num1 = a+b
+num2 = a-b
+num3 = a*b
+num4 = a/b
+num5 = a%b 
+num6 = a**b
+
+print(a+b)
+print(a-b)
+print(num3)
+print(num4)
+print(num5)
+print(num6)
