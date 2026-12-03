@@ -1,0 +1,12 @@
+# length of string ma string ma ketla letter se gane se 
+
+num = "keval" 
+num1 = len(num)
+
+print(num1)
+
+name = "vasani keval "
+name1 = len(name)
+
+print(name1)
+
